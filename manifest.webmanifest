@@ -1,2 +1,2 @@
-{"name":"TetrisBlock","short_name":"TetrisBlock","id":"./","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#18191b","theme_color":"#3a3b3e","lang":"hr",
+{"name":"Brick Game Classic","short_name":"Brick Game","id":"./","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#18191b","theme_color":"#3a3b3e","lang":"hr",
 "icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"},{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"maskable"}]}
